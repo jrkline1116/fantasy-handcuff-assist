@@ -1,0 +1,66 @@
+name: Live tests
+on:
+  push:
+    branches: [live-tests]
+permissions:
+  contents: write
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 24 }
+      - run: npm install --no-save playwright && npx playwright install --with-deps chromium
+      - run: |
+          python3 -m http.server 8123 >/dev/null 2>&1 &
+          sleep 1
+          node scripts/check-live.mjs
+      - name: Save results
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898732+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan results-site && git rm -rqf --cached . && git add -f results && git commit -qm "Site check" && git push -f origin results-site
+  game1:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 24 }
+      - run: node scripts/measure-live-speed.mjs 340 | tee live-speed.log
+      - name: Save results
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898732+github-actions[bot]@users.noreply.github.com"
+          B="results-$GITHUB_JOB"; git checkout --orphan "$B" && git rm -rqf --cached . && git add -f live-speed.* && git commit -qm "Live speed" && git push -f origin "$B"
+  game2:
+    needs: game1
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 24 }
+      - run: node scripts/measure-live-speed.mjs 340 | tee live-speed.log
+      - name: Save results
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898732+github-actions[bot]@users.noreply.github.com"
+          B="results-$GITHUB_JOB"; git checkout --orphan "$B" && git rm -rqf --cached . && git add -f live-speed.* && git commit -qm "Live speed" && git push -f origin "$B"
+  game3:
+    needs: game2
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 24 }
+      - run: node scripts/measure-live-speed.mjs 340 | tee live-speed.log
+      - name: Save results
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898732+github-actions[bot]@users.noreply.github.com"
+          B="results-$GITHUB_JOB"; git checkout --orphan "$B" && git rm -rqf --cached . && git add -f live-speed.* && git commit -qm "Live speed" && git push -f origin "$B"
