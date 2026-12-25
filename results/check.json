@@ -1,0 +1,58 @@
+{
+  "espn": {
+    "plays": 193,
+    "players": 16,
+    "playsMatchedToPlayer": 129,
+    "samplePlay": {
+      "id": "401873140268",
+      "text": "(Shotgun) C.Stroud pass short left to N.Collins to PHI 38 for 3 yards (M.McWilliams).",
+      "at": 1798161764000
+    },
+    "sampleBox": [
+      "C.J. Stroud",
+      "|passing:16/28,114,4.1,2,0,0-0,49.0,90.5|rushing:5,15,3.0,0,6"
+    ]
+  },
+  "phone": {
+    "games": [
+      "Packers at Bears\n11:00 AM · Soldier Field\n30°\nWind 20 mph\nRain 0%\nWind 20 mph",
+      "Bills at Broncos\n2:30 PM · Empower Field at Mile High\n54°\nWind 6 mph\nRain 1%\nNo concerns",
+      "Rams at Seahawks\n6:15 PM · Lumen Field\n46°\nWind 5 mph\nRain 1%\nNo concerns",
+      "Bengals at Colts\n2:30 PM · Lucas Oil Stadium\n46°\nWind 8 mph\nRain 56%\nRoof may be closed",
+      "Commanders at Vikings\n6:00 PM · U.S. Bank Stadium\nIndoors\nWeather won't matter",
+      "Buccaneers at Falcons\n11:00 AM · Mercedes-Benz Stadium\n48°\nWind 10 mph\nRain 8%\nRoof may be closed",
+      "Chargers at Dolphins\n11:00 AM · Hard Rock Stadium\n77°\nWind 7 mph\nRain 23%\nNo concerns",
+      "Cardinals at Saints\n11:00 AM · Caesars Superdome\nIndoors\nWeather won't matter",
+      "Patriots at Jets\n11:00 AM · MetLife Stadium\n47°\nWind 3 mph\nRain 14%\nNo concerns",
+      "Panthers at Steelers\n11:00 AM · Acrisure Stadium\n43°\nWind 5 mph\nRain 36%\nNo concerns",
+      "Browns at Ravens\n11:00 AM · M&T Bank Stadium\n46°\nWind 6 mph\nRain 43%\nRain possible",
+      "Titans at Raiders\n2:05 PM · Allegiant Stadium\nIndoors\nWeather won't matter",
+      "49ers at Chiefs\n2:25 PM · GEHA Field at Arrowhead Stadium\n50°\nWind 5 mph\nRain 0%\nNo concerns",
+      "Jaguars at Cowboys\n6:20 PM · AT&T Stadium\n51°\nWind 5 mph\nRain 0%\nRoof may be closed",
+      "Giants at Lions\n6:15 PM · Ford Field\nIndoors\nWeather won't matter"
+    ],
+    "detail": "Green Bay Packers at Chicago Bears\n\nFriday, December 25 at 11:00 AM\nSoldier Field, Chicago, IL\n\nRough weather Wind 20 mph\n\nAt kickoff\n30°\nFeels like\n17°\nTop wind\n20 mph WSW\nTop gust\n30 mph\nRain and melted snow\nNone\nSnowfall\nNone\nHour by hour\nTime\tTemp\tWind\tGust\tRain/snow\tSky\n11 AM\t30°\t20 WSW\t30\t0%\tSunny\n12 PM\t32°\t20 WSW\t28\t0%\tSunny\n1 PM\t34°\t20 WSW\t25\t0%\tSunny\n2 PM\t35°\t15 SW\t24\t0%\tMostly Sunny\n\nWind and gusts in mph. Full National Weather Service forecast",
+    "errors": []
+  },
+  "desktop": {
+    "games": [
+      "Packers at Bears\n11:00 AM · Soldier Field\n30°\nWind 20 mph\nRain 0%\nWind 20 mph",
+      "Bills at Broncos\n2:30 PM · Empower Field at Mile High\n54°\nWind 6 mph\nRain 1%\nNo concerns",
+      "Rams at Seahawks\n6:15 PM · Lumen Field\n46°\nWind 5 mph\nRain 1%\nNo concerns",
+      "Bengals at Colts\n2:30 PM · Lucas Oil Stadium\n46°\nWind 8 mph\nRain 56%\nRoof may be closed",
+      "Commanders at Vikings\n6:00 PM · U.S. Bank Stadium\nIndoors\nWeather won't matter",
+      "Buccaneers at Falcons\n11:00 AM · Mercedes-Benz Stadium\n48°\nWind 10 mph\nRain 8%\nRoof may be closed",
+      "Chargers at Dolphins\n11:00 AM · Hard Rock Stadium\n77°\nWind 7 mph\nRain 23%\nNo concerns",
+      "Cardinals at Saints\n11:00 AM · Caesars Superdome\nIndoors\nWeather won't matter",
+      "Patriots at Jets\n11:00 AM · MetLife Stadium\n47°\nWind 3 mph\nRain 14%\nNo concerns",
+      "Panthers at Steelers\n11:00 AM · Acrisure Stadium\n43°\nWind 5 mph\nRain 36%\nNo concerns",
+      "Browns at Ravens\n11:00 AM · M&T Bank Stadium\n46°\nWind 6 mph\nRain 43%\nRain possible",
+      "Titans at Raiders\n2:05 PM · Allegiant Stadium\nIndoors\nWeather won't matter",
+      "49ers at Chiefs\n2:25 PM · GEHA Field at Arrowhead Stadium\n50°\nWind 5 mph\nRain 0%\nNo concerns",
+      "Jaguars at Cowboys\n6:20 PM · AT&T Stadium\n51°\nWind 5 mph\nRain 0%\nRoof may be closed",
+      "Giants at Lions\n6:15 PM · Ford Field\nIndoors\nWeather won't matter"
+    ],
+    "detail": "Green Bay Packers at Chicago Bears\n\nFriday, December 25 at 11:00 AM\nSoldier Field, Chicago, IL\n\nRough weather Wind 20 mph\n\nAt kickoff\n30°\nFeels like\n17°\nTop wind\n20 mph WSW\nTop gust\n30 mph\nRain and melted snow\nNone\nSnowfall\nNone\nHour by hour\nTime\tTemp\tFeels\tWind\tGust\tRain/snow\tSky\n11 AM\t30°\t17°\t20 WSW\t30\t0%\tSunny\n12 PM\t32°\t21°\t20 WSW\t28\t0%\tSunny\n1 PM\t34°\t23°\t20 WSW\t25\t0%\tSunny\n2 PM\t35°\t24°\t15 SW\t24\t0%\tMostly Sunny\n\nWind and gusts in mph. Full National Weather Service forecast",
+    "errors": []
+  }
+}
