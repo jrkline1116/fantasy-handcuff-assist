@@ -1,0 +1,18 @@
+name: Sleeper check
+on:
+  push:
+    branches: [sleeper-check]
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node check.mjs
+      - run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan results-sleeper && git rm -rq --cached . && git add -f result.json && git commit -qm "Sleeper check" && git push -f origin results-sleeper
