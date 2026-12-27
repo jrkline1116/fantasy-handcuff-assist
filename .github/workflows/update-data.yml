@@ -1,13 +1,6 @@
 name: Update backfield data
 
 on:
-  schedule:
-    # Times are UTC; Arizona is UTC-7. GitHub often starts scheduled runs late,
-    # so each update morning tries three times. A run with nothing new commits nothing.
-    # Tuesday: full stats after Monday Night Football. Friday: final injury reports.
-    - cron: '17 12 * * 2,5'   # 5:17am Arizona
-    - cron: '17 14 * * 2,5'   # 7:17am
-    - cron: '17 16 * * 2,5'   # 9:17am
   workflow_dispatch:        # adds a "Run workflow" button on the Actions tab
 
 permissions:
